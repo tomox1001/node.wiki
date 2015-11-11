@@ -9,7 +9,7 @@ https://github.com/minus-tsunderation/infla
 ## google drive
 https://drive.google.com/a/cyberagent.co.jp/folderview?id=0By9L6B0uxFDcZEVuNEN2SHItMGs&usp=sharing
 
-## AWS(tomox)
+## AWS
 ### EC2
 https://ap-northeast-1.console.aws.amazon.com/ec2/v2/home?region=ap-northeast-1#Instances:sort=Env
 
@@ -19,11 +19,11 @@ http://52.192.52.13:8080
 ### server
 http://52.192.138.91:8080/getOrder/test
 
-## local(tomox)
+## local
 ### jenkins
 http://172.30.0.136:18080/
 
-# EC2(tomox)
+# EC2
 ## web
 ### client
 52.192.52.13
