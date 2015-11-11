@@ -19,10 +19,10 @@ https://drive.google.com/a/cyberagent.co.jp/folderview?id=0By9L6B0uxFDcZEVuNEN2S
 
 ## EC2
 ### web
-**client**
+**client**  
 52.192.52.13
 
-**server**
+**server**  
 52.192.138.91
 
 ### db
