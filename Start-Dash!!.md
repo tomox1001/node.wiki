@@ -11,13 +11,13 @@ ssh -i "/Users/A12319/.ssh/minus-tsunderation.pem" ec2-user@X.X.X.X
 # ping
 ansible -i hosts --private-key=/Users/A12319/.ssh/minus-tsunderation.pem X.X.X.X -m ping 
 ```
-- [ ] provisioning
+- [ ] ansible - provisioning
 ```bash
 ansible-playbook -i hosts --private-key=/Users/A12319/.ssh/minus-tsunderation.pem playbooks/web/install.yml
 ansible-playbook -i hosts --private-key=/Users/A12319/.ssh/minus-tsunderation.pem playbooks/db/install.yml
 ```
 - [ ] `node/lib/config/product.js`のIPを本番用に書き換える
-- [ ] deploy
+- [ ] ansible - deploy
 ```bash
 ansible-playbook -i hosts --private-key=/Users/A12319/.ssh/minus-tsunderation.pem playbooks/web/deploy.yml
 ```
