@@ -28,7 +28,10 @@ ansible-playbook -i hosts --private-key=/Users/A12319/.ssh/minus-tsunderation.pe
 ansible-playbook -i hosts --private-key=/Users/A12319/.ssh/minus-tsunderation.pem playbooks/web/deploy.yml
 ```
 - [ ] client疎通確認
+http://0.0.0.0:8080
+
 - [ ] server疎通確認
+http://0.0.0.0:8080/getOrder/test
 
 ## データインポート
 - [ ] tsv -> json
