@@ -15,6 +15,7 @@ ssh -i "/Users/A12319/.ssh/minus-tsunderation.pem" ec2-user@X.X.X.X
 # ping
 ansible -i hosts --private-key=/Users/A12319/.ssh/minus-tsunderation.pem X.X.X.X -m ping 
 ```
+- [ ] `nginx.conf`の`root`と`proxy_pass`を本番用に書き換える
 - [ ] ansible - provisioning
 ```bash
 ansible-playbook -i hosts --private-key=/Users/A12319/.ssh/minus-tsunderation.pem playbooks/web/install.yml
