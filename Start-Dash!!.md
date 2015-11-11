@@ -37,3 +37,6 @@ http://0.0.0.0:8080/getOrder/test
 ## データインポート
 - [ ] tsv -> json
 - [ ] mongo import
+
+## 後処理
+- [ ] EC2インスタンス落とす
