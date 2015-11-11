@@ -1,4 +1,7 @@
 ## Link
+### memo
+https://www.evernote.com/shard/s10/sh/66887709-b39c-4295-ba29-75e43b962df9/9acc1e9914134551
+
 ### github
 **node** -  https://github.com/minus-tsunderation/node  
 **infla** - https://github.com/minus-tsunderation/infla
