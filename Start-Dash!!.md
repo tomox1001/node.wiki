@@ -45,5 +45,9 @@ http://0.0.0.0:8080/getOrder/test
 - [ ] tsv -> json
 - [ ] mongo import
 
+## End Dash!!!
+- [ ] `newrelic`外す
+- [ ] `logger`外す
+
 ## 後処理
 - [ ] EC2インスタンス落とす
