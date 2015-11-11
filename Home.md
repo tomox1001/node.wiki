@@ -1,4 +1,4 @@
-# link
+# Link
 ## github
 ### node
 https://github.com/minus-tsunderation/node
@@ -22,3 +22,22 @@ http://52.192.138.91:8080/getOrder/test
 ## local(tomox)
 ### jenkins
 http://172.30.0.136:18080/
+
+# EC2(tomox)
+## web
+### client
+52.192.52.13
+
+### server
+52.192.138.91
+
+## db
+52.192.138.91
+
+# Path
+## web
+### node log
+```
+/tmp/access.log
+/tmp/app.log
+```
