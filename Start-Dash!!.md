@@ -1,7 +1,10 @@
+# Start Dash!!!
 ![Start Dash!!](http://c.okmusic.jp/news_images/images/37606/original.jpg?1364991957)
 
-## Start Dash!!!
+## 事前準備
 - [ ] jenkins疎通確認
+
+## プロビジョニング
 - [ ] `~.pem`ファイルを`chmod 400`して`~/.ssh`に配置する
 ```bash
 ssh -i "/Users/A12319/.ssh/minus-tsunderation.pem" ec2-user@X.X.X.X
@@ -16,6 +19,8 @@ ansible -i hosts --private-key=/Users/A12319/.ssh/minus-tsunderation.pem X.X.X.X
 ansible-playbook -i hosts --private-key=/Users/A12319/.ssh/minus-tsunderation.pem playbooks/web/install.yml
 ansible-playbook -i hosts --private-key=/Users/A12319/.ssh/minus-tsunderation.pem playbooks/db/install.yml
 ```
+
+## デプロイ
 - [ ] `node/lib/config/product.js`のIPを本番用に書き換える
 - [ ] ansible - deploy
 ```bash
