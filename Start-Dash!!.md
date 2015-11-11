@@ -1,1 +1,1 @@
-http://c.okmusic.jp/news_images/images/37606/original.jpg?1364991957
+![Start Dash!!](http://c.okmusic.jp/news_images/images/37606/original.jpg?1364991957)
