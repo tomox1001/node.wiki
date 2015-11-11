@@ -10,12 +10,15 @@ http://0.0.0.0:18080
 ```bash
 ssh -i "/Users/A12319/.ssh/minus-tsunderation.pem" ec2-user@X.X.X.X
 ```
+
 - [ ] `infla/ansible/hosts`のIPを本番用に書き換える
 ```bash
 # ping
 ansible -i hosts --private-key=/Users/A12319/.ssh/minus-tsunderation.pem X.X.X.X -m ping 
 ```
+
 - [ ] `nginx.conf`の`root`と`proxy_pass`を本番用に書き換える
+
 - [ ] ansible - provisioning
 ```bash
 ansible-playbook -i hosts --private-key=/Users/A12319/.ssh/minus-tsunderation.pem playbooks/web/install.yml
@@ -24,10 +27,14 @@ ansible-playbook -i hosts --private-key=/Users/A12319/.ssh/minus-tsunderation.pe
 
 ## デプロイ
 - [ ] `node/lib/config/product.js`のIPを本番用に書き換える
+
+- [ ] `newrelic.js`の`app_name`を`TOTEC2015`に変更
+
 - [ ] ansible - deploy
 ```bash
 ansible-playbook -i hosts --private-key=/Users/A12319/.ssh/minus-tsunderation.pem playbooks/web/deploy.yml
 ```
+
 - [ ] client疎通確認  
 http://0.0.0.0:8080
 
