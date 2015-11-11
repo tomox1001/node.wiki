@@ -47,5 +47,6 @@ http://0.0.0.0:8080/getOrder/test
 - [ ] mongo import
 
 ## End Dash!!!
-- [ ] `newrelic`外す
-- [ ] `logger`外す
+- [ ] `newrelic` OFF!!
+- [ ] `kataribe` OFF!!
+- [ ] `logger` OFF!!
