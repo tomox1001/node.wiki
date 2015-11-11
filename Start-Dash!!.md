@@ -2,6 +2,7 @@
 ![Start Dash!!](http://c.okmusic.jp/news_images/images/37606/original.jpg?1364991957)
 
 ## 事前準備
+- [ ] お菓子と飲み物の準備
 - [ ] jenkins疎通確認
 ```
 http:0.0.0.0:18080
@@ -29,3 +30,7 @@ ansible-playbook -i hosts --private-key=/Users/A12319/.ssh/minus-tsunderation.pe
 ```bash
 ansible-playbook -i hosts --private-key=/Users/A12319/.ssh/minus-tsunderation.pem playbooks/web/deploy.yml
 ```
+
+## データインポート
+- [ ] tsv -> json
+- [ ] mongo import
