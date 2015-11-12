@@ -7,6 +7,17 @@
 - [ ] jenkins疎通確認  
 http://0.0.0.0:18080
 
+## データインポート
+- [ ] tsv -> json
+```
+$ cd ~/Project/minus-tsunderation/infla/scripts/tsv2json
+$ node index.js
+```
+- [ ] mongo import
+```
+$ sh import.sh
+```
+
 ## プロビジョニング
 - [ ] `~.pem`ファイルを`chmod 400`して`/tmp`に配置する
 ```bash
@@ -46,16 +57,6 @@ http://0.0.0.0:8080
 - [ ] server疎通確認  
 http://0.0.0.0:8080/getOrder/test
 
-## データインポート
-- [ ] tsv -> json
-```
-$ cd ~/Project/minus-tsunderation/infla/scripts/tsv2json
-$ node index.js
-```
-- [ ] mongo import
-```
-$ sh import.sh
-```
 
 ## END:DASH!!!
 - [ ] `newrelic` off  
