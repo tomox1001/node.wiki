@@ -17,12 +17,11 @@ https://drive.google.com/a/cyberagent.co.jp/folderview?id=0By9L6B0uxFDcZEVuNEN2S
 **jenkins** - http://172.30.0.136:18080/
 
 ## EC2 - tomox
-### web
 **client**  
 52.192.52.13
 
 **server**  
 52.192.138.91
 
-### db
+**db**  
 52.192.138.91
