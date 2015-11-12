@@ -24,4 +24,4 @@ https://drive.google.com/a/cyberagent.co.jp/folderview?id=0By9L6B0uxFDcZEVuNEN2S
 52.192.138.91
 
 **db**  
-52.192.138.91
+52.192.138.45
