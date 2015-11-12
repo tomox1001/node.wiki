@@ -46,6 +46,9 @@ http://0.0.0.0:8080/getOrder/test
 ## データインポート
 - [ ] tsv -> json
 - [ ] mongo import
+```
+$ mongoimport -d mt -c sample --file ./data/sample.json
+```
 
 ## END:DASH!!!
 - [ ] `newrelic` off  
