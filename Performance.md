@@ -11,6 +11,11 @@ $ sudo cat /var/log/nginx/access.log | ./kataribe -f kataribe.toml
 # profiling on
 db.setProfilingLevel(1)
 
+## redis
+```
+redis-cli slowlog get 5
+```
+
 # find slow query
 db.system.profile.find();
 
