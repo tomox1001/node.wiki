@@ -53,7 +53,6 @@ $ node index.js
 ```
 - [ ] mongo import
 ```
-$ cd ~/Project/minus-tsunderation/infla/scripts/tsv2json
 $ sh import.sh
 ```
 
