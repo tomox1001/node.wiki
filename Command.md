@@ -9,10 +9,20 @@ ssh -i "/tmp/minus-tsunderation.pem" ec2-user@52.192.138.45
 ```
 
 ## scp
+### local -> EC2
 ```bash
-# local -> EC2
+# file
 scp  -i "/tmp/minus-tsunderation.pem" -c aes128-cbc ./filename ec2-user@52.192.52.13:./
 
-# EC2 -> local
-scp  -i "/tmp/minus-tsunderation.pem" -c aes128-cbc ec2-user@52.192.52.13:./filename .
+# dir
+scp  -r -i "/tmp/minus-tsunderation.pem" -c aes128-cbc ./dirname ec2-user@52.192.52.13:./
+```
+
+### EC2 -> local
+```bash
+# file
+scp  -i "/tmp/minus-tsunderation.pem" -c aes128-cbc ./filename ec2-user@52.192.52.13:./
+
+# dir
+scp  -r -i "/tmp/minus-tsunderation.pem" -c aes128-cbc ec2-user@52.192.52.13:./dirname .
 ```
