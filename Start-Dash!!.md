@@ -50,4 +50,4 @@ http://0.0.0.0:8080/getOrder/test
 ## End Dash!!!
 - [ ] `newrelic` OFF!!
 - [ ] `kataribe` OFF!!
-- [ ] `logger` OFF!!
+- [ ] `node logger` OFF!!
