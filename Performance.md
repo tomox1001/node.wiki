@@ -7,6 +7,6 @@ $ sudo cat /var/log/nginx/access.log | ./kataribe -f kataribe.toml
 ```
 
 ### log
-node
+#### node
 - /tmp/access.log
 - /tmp/app.log
