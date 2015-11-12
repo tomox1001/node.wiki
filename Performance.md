@@ -8,12 +8,13 @@ $ sudo cat /var/log/nginx/access.log | ./kataribe -f kataribe.toml
 
 ## mongo
 ```bash
-# slow query log ON
-db.setProfilingLevel(1,20)
+# profiling on
+db.setProfilingLevel(1)
 
+# find slow query
 db.system.profile.find();
 
-# slow query log OFF
+# profiling off
 db.setProfilingLevel(0)
 ```
 
