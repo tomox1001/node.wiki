@@ -20,6 +20,7 @@ ansible -i hosts --private-key=/tmp/minus-tsunderation.pem X.X.X.X -m ping
 ```
 
 - [ ] `nginx.conf`の`root`と`proxy_pass`を本番用に書き換える
+- [ ] `nginx.conf`のportをレギュレーションに合わせて修正する
 
 - [ ] ansible - provisioning
 ```bash
