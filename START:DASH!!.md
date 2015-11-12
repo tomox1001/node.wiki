@@ -47,9 +47,14 @@ http://0.0.0.0:8080/getOrder/test
 
 ## データインポート
 - [ ] tsv -> json
+```
+$ cd ~/Project/minus-tsunderation/infla/scripts/tsv2json
+$ node index.js
+```
 - [ ] mongo import
 ```
-$ mongoimport -d mt -c sample --file ./data/sample.json
+$ cd ~/Project/minus-tsunderation/infla/scripts/tsv2json
+$ sh import.sh
 ```
 
 ## END:DASH!!!
