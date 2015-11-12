@@ -22,3 +22,6 @@ db.setProfilingLevel(0)
 ### node
 `/tmp/access.log`  
 `/tmp/app.log`
+
+### mongo
+`/data/mongodb/logs`
