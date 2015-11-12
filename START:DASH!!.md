@@ -51,3 +51,4 @@ http://0.0.0.0:8080/getOrder/test
 - [ ] `newrelic` OFF!!
 - [ ] `kataribe` OFF!!
 - [ ] `node logger` OFF!!
+- [ ] `mongo profile` OFF!! `db.setProfilingLevel(0)`
