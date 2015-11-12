@@ -1,5 +1,7 @@
 ## newrelic  
 http://newrelic.com/
+ID:tomox1001@gmail.com
+PASS:口頭で伝えます
 
 ## kataribe
 ```bash
