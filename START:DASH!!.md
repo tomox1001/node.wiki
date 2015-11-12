@@ -49,6 +49,8 @@ http://0.0.0.0:8080/getOrder/test
 
 ## END:DASH!!!
 - [ ] `newrelic` OFF!!
+node/app.js -> `// require('newrelic');`
 - [ ] `kataribe` OFF!!
-- [ ] `node logger` OFF!!
-- [ ] `mongo profile` OFF!! `db.setProfilingLevel(0)`
+nginx.conf -> `access_log off;`
+- [ ] `mongo profile` OFF!!
+`db.setProfilingLevel(0)`
