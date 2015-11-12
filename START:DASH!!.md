@@ -10,8 +10,8 @@ http://0.0.0.0:18080
 ## データインポート
 - [ ] tsv -> json
 ```
-$ cd ~/Project/minus-tsunderation/infla/scripts/tsv2json
-$ node index.js
+$ cd ~/Project/minus-tsunderation/infla/scripts
+$ cat data/small.tsv | sh ./tsv2json.sh > data/small.json
 ```
 - [ ] mongo import
 ```
