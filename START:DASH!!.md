@@ -8,7 +8,7 @@
 http://0.0.0.0:18080
 
 ## プロビジョニング
-- [ ] `~.pem`ファイルを`chmod 400`して`~/.ssh`に配置する
+- [ ] `~.pem`ファイルを`chmod 400`して`/tmp`に配置する
 ```bash
 ssh -i "/tmp/minus-tsunderation.pem" ec2-user@X.X.X.X
 ```
