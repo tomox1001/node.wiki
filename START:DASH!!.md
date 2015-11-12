@@ -32,6 +32,8 @@ ansible-playbook -i hosts --private-key=/Users/A12319/.ssh/minus-tsunderation.pe
 
 - [ ] `newrelic.js`の`app_name`を`TOTEC2015`に変更
 
+- [ ] `node/lib/conf/collection.js`にコレクションを追加
+
 - [ ] ansible - deploy
 ```bash
 ansible-playbook -i hosts --private-key=/Users/A12319/.ssh/minus-tsunderation.pem playbooks/web/deploy.yml
