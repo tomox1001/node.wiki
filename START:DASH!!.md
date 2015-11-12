@@ -48,9 +48,9 @@ http://0.0.0.0:8080/getOrder/test
 - [ ] mongo import
 
 ## END:DASH!!!
-- [ ] `newrelic` OFF!!  
+- [ ] `newrelic` off
 node/app.js -> `// require('newrelic');`
-- [ ] `kataribe` OFF!!  
+- [ ] `kataribe` off
 nginx.conf -> `access_log off;`
-- [ ] `mongo profile` OFF!!  
+- [ ] `mongo profile` off
 `db.setProfilingLevel(0)`
