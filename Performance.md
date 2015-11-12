@@ -1,4 +1,3 @@
-## performance
 ### nginx
 ```bash
 # kataribe
