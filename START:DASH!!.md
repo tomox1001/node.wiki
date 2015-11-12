@@ -11,7 +11,7 @@ http://0.0.0.0:18080
 - [ ] tsv -> json
 ```
 $ cd ~/Project/minus-tsunderation/infla/scripts
-$ cat data/small.tsv | sh ./tsv2json.sh > data/small.json
+$ sh convert.sh FILENAME
 ```
 - [ ] mongo import
 ```
