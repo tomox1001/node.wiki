@@ -16,7 +16,7 @@ https://drive.google.com/a/cyberagent.co.jp/folderview?id=0By9L6B0uxFDcZEVuNEN2S
 ### local
 **jenkins** - http://172.30.0.136:18080/
 
-## EC2
+## EC2 - tomox
 ### web
 **client**  
 52.192.52.13
@@ -26,11 +26,3 @@ https://drive.google.com/a/cyberagent.co.jp/folderview?id=0By9L6B0uxFDcZEVuNEN2S
 
 ### db
 52.192.138.91
-
-## Path
-### web
-node log
-```
-/tmp/access.log
-/tmp/app.log
-```
