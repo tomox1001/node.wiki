@@ -13,7 +13,7 @@ https://drive.google.com/a/cyberagent.co.jp/folderview?id=0By9L6B0uxFDcZEVuNEN2S
 http://52.192.135.21  
 http://52.192.135.21:8080  
 http://52.192.127.62  
-http://52.192.135.62:8080  
+http://52.192.127.62:8080  
 http://52.192.126.124  
 http://52.192.126.124:8080
 
