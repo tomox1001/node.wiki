@@ -21,7 +21,7 @@ scp -r -c aes128-cbc ./dirname player@52.192.126.124:./
 ### EC2 -> local
 ```bash
 # file
-scp -c aes128-cbc ./filename player@52.192.126.124:./
+scp -c aes128-cbc player@52.192.126.124:./filename .
 
 # dir
 scp -r -c aes128-cbc player@52.192.126.124:./dirname .
