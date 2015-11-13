@@ -22,7 +22,7 @@ $ sh import.sh
 - [ ] `infla/ansible/hosts`のIPを本番用に書き換える
 ```bash
 # ping
-ansible -i hosts --private-key=/tmp/minus-tsunderation.pem X.X.X.X -m ping 
+ansible -i hosts X.X.X.X -m ping 
 ```
 
 - [ ] `nginx.conf`の`root`と`proxy_pass`を本番用に書き換える
@@ -30,8 +30,8 @@ ansible -i hosts --private-key=/tmp/minus-tsunderation.pem X.X.X.X -m ping
 
 - [ ] ansible - provisioning
 ```bash
-ansible-playbook -i hosts --private-key=/tmp/minus-tsunderation.pem playbooks/web/install.yml
-ansible-playbook -i hosts --private-key=/tmp/minus-tsunderation.pem playbooks/db/install.yml
+ansible-playbook -i hosts playbooks/web/install.yml
+ansible-playbook -i hosts playbooks/db/install.yml
 ```
 
 ## デプロイ
@@ -43,7 +43,7 @@ ansible-playbook -i hosts --private-key=/tmp/minus-tsunderation.pem playbooks/db
 
 - [ ] ansible - deploy
 ```bash
-ansible-playbook -i hosts --private-key=/tmp/minus-tsunderation.pem playbooks/web/deploy.yml
+ansible-playbook -i hosts playbooks/web/deploy.yml
 ```
 
 - [ ] client疎通確認  
