@@ -11,7 +11,7 @@ https://drive.google.com/a/cyberagent.co.jp/folderview?id=0By9L6B0uxFDcZEVuNEN2S
 
 ### AWS
 **client** - http://52.192.135.21  
-**server** - http://52.192.127.62:8080
+**server** - http://52.192.135.21:8080
 
 ### local
 **jenkins** - http://172.19.35.58:18080/
