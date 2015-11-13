@@ -12,7 +12,7 @@ ssh player@52.192.126.124
 ### local -> EC2
 ```bash
 # file
-scp -r -c aes128-cbc ./filename player@52.192.126.124:./
+scp -c aes128-cbc ./filename player@52.192.126.124:./
 
 # dir
 scp -r -c aes128-cbc ./dirname player@52.192.126.124:./
@@ -21,7 +21,7 @@ scp -r -c aes128-cbc ./dirname player@52.192.126.124:./
 ### EC2 -> local
 ```bash
 # file
-scp -r -c aes128-cbc ./filename player@52.192.126.124:./
+scp -c aes128-cbc ./filename player@52.192.126.124:./
 
 # dir
 scp -r -c aes128-cbc player@52.192.126.124:./dirname .
