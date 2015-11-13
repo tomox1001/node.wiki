@@ -1,30 +1,30 @@
 ## ssh
 ```bash
 # client
-ssh -i "/tmp/minus-tsunderation.pem" ec2-user@52.192.52.13
+ssh player@52.192.135.21
 # server
-ssh -i "/tmp/minus-tsunderation.pem" ec2-user@52.192.138.91
+ssh player@52.192.127.62
 # db
-ssh -i "/tmp/minus-tsunderation.pem" ec2-user@52.192.138.45
+ssh player@52.192.126.124
 ```
 
 ## scp
 ### local -> EC2
 ```bash
 # file
-scp  -i "/tmp/minus-tsunderation.pem" -c aes128-cbc ./filename ec2-user@52.192.52.13:./
+scp -r -c aes128-cbc ./filename player@52.192.126.124:./
 
 # dir
-scp  -r -i "/tmp/minus-tsunderation.pem" -c aes128-cbc ./dirname ec2-user@52.192.52.13:./
+scp -r -c aes128-cbc ./dirname player@52.192.126.124:./
 ```
 
 ### EC2 -> local
 ```bash
 # file
-scp  -i "/tmp/minus-tsunderation.pem" -c aes128-cbc ./filename ec2-user@52.192.52.13:./
+scp -r -c aes128-cbc ./filename player@52.192.126.124:./
 
 # dir
-scp  -r -i "/tmp/minus-tsunderation.pem" -c aes128-cbc ec2-user@52.192.52.13:./dirname .
+scp -r -c aes128-cbc player@52.192.126.124:./dirname .
 ```
 
 ## pm2
