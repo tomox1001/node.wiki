@@ -1,14 +1,14 @@
 ![Start Dash!!](http://c.okmusic.jp/news_images/images/37606/original.jpg?1364991957)
 
 ## 事前準備
-- [ ] お菓子と飲み物の準備
-- [ ] tomox EC2インスタンス落とす
-- [ ] デフォルトのnodejsのバージョンを`v0.12.7`にしておく
-- [ ] jenkins疎通確認  
+- [x] お菓子と飲み物の準備
+- [x] tomox EC2インスタンス落とす
+- [x] デフォルトのnodejsのバージョンを`v0.12.7`にしておく
+- [x] jenkins疎通確認  
 http://0.0.0.0:18080
 
 ## データインポート
-- [ ] tsv -> json
+- [x] tsv -> json
 ```
 $ cd ~/Project/minus-tsunderation/infla/scripts
 $ sh convert.sh FILENAME
