@@ -18,16 +18,16 @@ $ sh import.sh
 ```
 
 ## プロビジョニング
-- [ ] `infla/ansible/hosts`のIPを本番用に書き換える
+- [x] `infla/ansible/hosts`のIPを本番用に書き換える
 ```bash
 # ping
 ansible -i hosts X.X.X.X -m ping 
 ```
 
-- [ ] `nginx.conf`の`root`と`proxy_pass`を本番用に書き換える
-- [ ] `nginx.conf`のportをレギュレーションに合わせて修正する
+- [x] `nginx.conf`の`root`と`proxy_pass`を本番用に書き換える
+- [x] `nginx.conf`のportをレギュレーションに合わせて修正する
 
-- [ ] ansible - provisioning
+- [x] ansible - provisioning
 ```bash
 ansible-playbook -i hosts playbooks/web/install.yml
 ansible-playbook -i hosts playbooks/db/install.yml
@@ -40,15 +40,15 @@ ansible-playbook -i hosts playbooks/db/install.yml
 
 - [x] `node/lib/conf/collection.js`にコレクションを追加
 
-- [ ] ansible - deploy
+- [x] ansible - deploy
 ```bash
 ansible-playbook -i hosts playbooks/web/deploy.yml
 ```
 
-- [ ] client疎通確認  
+- [x] client疎通確認  
 http://0.0.0.0:8080
 
-- [ ] server疎通確認  
+- [x] server疎通確認  
 http://0.0.0.0:8080/getOrder/test
 
 
