@@ -19,11 +19,6 @@ $ sh import.sh
 ```
 
 ## プロビジョニング
-- [ ] `~.pem`ファイルを`chmod 400`して`/tmp`に配置する
-```bash
-ssh -i "/tmp/minus-tsunderation.pem" ec2-user@X.X.X.X
-```
-
 - [ ] `infla/ansible/hosts`のIPを本番用に書き換える
 ```bash
 # ping
