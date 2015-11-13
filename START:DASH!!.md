@@ -5,7 +5,6 @@
 - [x] tomox EC2インスタンス落とす
 - [x] デフォルトのnodejsのバージョンを`v0.12.7`にしておく
 - [x] jenkins疎通確認  
-http://0.0.0.0:18080
 
 ## データインポート
 - [x] tsv -> json
@@ -35,11 +34,11 @@ ansible-playbook -i hosts playbooks/db/install.yml
 ```
 
 ## デプロイ
-- [ ] `node/lib/config/product.js`のIPを本番用に書き換える
+- [x] `node/lib/config/product.js`のIPを本番用に書き換える
 
-- [ ] `newrelic.js`の`app_name`を`TOTEC2015`に変更
+- [x] `newrelic.js`の`app_name`を`TOTEC2015`に変更
 
-- [ ] `node/lib/conf/collection.js`にコレクションを追加
+- [x] `node/lib/conf/collection.js`にコレクションを追加
 
 - [ ] ansible - deploy
 ```bash
