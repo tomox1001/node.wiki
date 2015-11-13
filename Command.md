@@ -44,15 +44,6 @@ $ pm2 delete all         # 全プロセスを削除
 $ pm2 ping               # pm2デーモン実行確認
 ```
 
-## ansible
-```bash
-# provisioning
-ansible-playbook -i hosts --private-key=/tmp/minus-tsunderation.pem playbooks/web/install.yml
-ansible-playbook -i hosts --private-key=/tmp/minus-tsunderation.pem playbooks/db/install.yml
-
-# deploy
-ansible-playbook -i hosts --private-key=/tmp/minus-tsunderation.pem playbooks/web/deploy.yml
-```
 ## jenkins
 ```bash
 vi ~/Library/LaunchAgents/homebrew.mxcl.jenkins.plist
