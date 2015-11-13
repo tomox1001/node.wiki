@@ -10,8 +10,8 @@ https://www.evernote.com/shard/s10/sh/66887709-b39c-4295-ba29-75e43b962df9/9acc1
 https://drive.google.com/a/cyberagent.co.jp/folderview?id=0By9L6B0uxFDcZEVuNEN2SHItMGs&usp=sharing
 
 ### AWS
-**client** - http://52.192.135.21/
-**server** - http://52.192.138.91/getOrder/test
+**client** - http://52.192.135.21/  
+**server** - http://52.192.127.62/getOrder/test
 
 ### local
 **jenkins** - http://172.19.35.58:18080/
