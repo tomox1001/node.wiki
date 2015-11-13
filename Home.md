@@ -18,10 +18,10 @@ https://drive.google.com/a/cyberagent.co.jp/folderview?id=0By9L6B0uxFDcZEVuNEN2S
 
 ## EC2 - tomox
 **client**  
-52.192.52.13
+52.192.135.21
 
 **server**  
-52.192.138.91
+52.192.127.62
 
 **db**  
-52.192.138.45
+52.192.126.124
