@@ -2,7 +2,7 @@
 
 ## 事前準備
 - [x] お菓子と飲み物の準備
-- [x] tomox EC2インスタンス落とす
+- [x] テスト用EC2インスタンス落とす
 - [x] デフォルトのnodejsのバージョンを`v0.12.7`にしておく
 - [x] jenkins疎通確認  
 
@@ -53,9 +53,9 @@ http://0.0.0.0:8080/getOrder/test
 
 
 ## END:DASH!!!
-- [ ] `newrelic` off  
+- [x] `newrelic` off  
 node/app.js -> `// require('newrelic');`
-- [ ] `kataribe` off  
+- [x] `kataribe` off  
 nginx.conf -> `access_log off;`
-- [ ] `mongo profile` off  
+- [x] `mongo profile` off  
 `db.setProfilingLevel(0)`
