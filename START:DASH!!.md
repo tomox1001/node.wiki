@@ -12,7 +12,7 @@
 $ cd ~/Project/minus-tsunderation/infla/scripts
 $ sh convert.sh FILENAME
 ```
-- [ ] mongo import
+- [x] mongo import
 ```
 $ sh import.sh
 ```
