@@ -1,9 +1,3 @@
-## newrelic  
-http://newrelic.com/  
-  
-ID - tomox1001@gmail.com  
-PASS - アレ
-
 ## kataribe
 ```bash
 $ sudo cat /var/log/nginx/access.log | ./kataribe -f kataribe.toml
